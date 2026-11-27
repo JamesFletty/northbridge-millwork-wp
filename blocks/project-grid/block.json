@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "northbridge/project-grid",
+	"version": "1.0.0",
+	"title": "Project Grid",
+	"category": "widgets",
+	"icon": "grid-view",
+	"description": "Server-rendered grid of Northbridge projects with an optional sector filter.",
+	"keywords": [ "portfolio", "projects", "work", "millwork" ],
+	"textdomain": "northbridge",
+	"attributes": {
+		"count": { "type": "integer", "default": 6 },
+		"sector": { "type": "string", "default": "" },
+		"showFilter": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true }
+	},
+	"editorScript": "file:./editor.js"
+}

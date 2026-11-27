@@ -1,0 +1,16 @@
+/*
+Theme Name:        Northbridge Millwork
+Theme URI:         https://northbridgemillwork.example/
+Author:            James Fletty
+Description:       A hand-built classic theme for an architectural millwork and commercial interiors studio. Custom "Project" post type with sector taxonomy and native meta fields, a server-rendered project grid block, theme.json design tokens, and zero page-builder or jQuery dependencies.
+Version:           1.0.0
+Requires at least: 6.5
+Tested up to:      6.7
+Requires PHP:      8.1
+License:           GNU General Public License v2 or later
+License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:       northbridge
+Tags:              portfolio, custom-colors, editor-style, block-patterns, translation-ready, accessibility-ready
+*/
+
+/* Front-end styles live in assets/css/ and are enqueued from inc/assets.php. */
